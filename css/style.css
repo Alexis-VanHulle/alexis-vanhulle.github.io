@@ -290,6 +290,7 @@ a:hover {
   padding: 12px 20px;
   text-decoration: none;
   margin-top: 40px;
+  border-radius: 10px;
 }
  
 .bouton:hover {
