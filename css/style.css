@@ -394,10 +394,9 @@ a:hover {
  
   nav ul {
     width: 100%;
-    font-size: 15px;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 20px;
+    font-size: 16px;
+    justify-content: space-between;
+    flex-wrap: nowrap;
   }
  
   nav li {
@@ -407,7 +406,8 @@ a:hover {
   /* Zone de toucher agrandie pour les liens du menu */
   nav a {
     display: inline-block;
-    padding: 14px 0;
+    padding: 10px 4px;
+    white-space: nowrap;
   }
  
   /* À propos : tout en une colonne */
